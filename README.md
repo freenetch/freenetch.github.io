@@ -1,4 +1,4 @@
-# Free Netch - 11月19日21.5M/S|免费Clash节点/Singbox节点/V2ray节点/Shadowrocket节点/SSR节点节点推荐，Netch梯子购买推荐  更新时间 2026-11-19 09:12:31
+# Free Netch - 11月28日20.1M/S|免费V2ray节点/SSR节点/Clash节点/Singbox节点/Shadowrocket节点节点推荐，Netch梯子购买推荐  更新时间 2026-11-28 10:01:04
 所有免费clash节点都爬取自网络，请勿用于非法用途 。节点地址：<a href="https://freenetch.github.io" target="_blank">点击跳转</a>
 
 ## clash使用教程：
@@ -9,23 +9,23 @@
 
 ### 免费Clash节点订阅链接
 
-- https://freenetch.github.io/uploads/2026/11/0-20261119.yaml
-- https://freenetch.github.io/uploads/2026/11/1-20261119.yaml
-- https://freenetch.github.io/uploads/2026/11/2-20261119.yaml
-- https://freenetch.github.io/uploads/2026/11/3-20261119.yaml
-- https://freenetch.github.io/uploads/2026/11/4-20261119.yaml
+- https://freenetch.github.io/uploads/2026/11/0-20261128.yaml
+- https://freenetch.github.io/uploads/2026/11/1-20261128.yaml
+- https://freenetch.github.io/uploads/2026/11/2-20261128.yaml
+- https://freenetch.github.io/uploads/2026/11/3-20261128.yaml
+- https://freenetch.github.io/uploads/2026/11/4-20261128.yaml
 
 ### 免费V2ray节点订阅链接
 
-- https://freenetch.github.io/uploads/2026/11/0-20261119.txt
-- https://freenetch.github.io/uploads/2026/11/1-20261119.txt
-- https://freenetch.github.io/uploads/2026/11/2-20261119.txt
-- https://freenetch.github.io/uploads/2026/11/3-20261119.txt
-- https://freenetch.github.io/uploads/2026/11/4-20261119.txt
+- https://freenetch.github.io/uploads/2026/11/0-20261128.txt
+- https://freenetch.github.io/uploads/2026/11/1-20261128.txt
+- https://freenetch.github.io/uploads/2026/11/2-20261128.txt
+- https://freenetch.github.io/uploads/2026/11/3-20261128.txt
+- https://freenetch.github.io/uploads/2026/11/4-20261128.txt
 
 ### 免费Sing-box节点订阅链接
 
-- https://freenetch.github.io/uploads/2026/11/20261119.json
+- https://freenetch.github.io/uploads/2026/11/20261128.json
 
 ## 更多Clash节点订阅 ：
 
